@@ -3,10 +3,10 @@
 
 ## 빌드 방법
 
-### 방법 1 — build.bat 더블클릭 (권장)
+### 방법 1 — build.bat 더블클릭 (실행 안될수도 있음)
 자동으로 install → build → dist 폴더 오픈
 
-### 방법 2 — 명령 프롬프트
+### 방법 2 — 명령 프롬프트 (권장)
 ```cmd
 npm install      ← 최초 1회 (5~10분)
 npm run build    ← EXE 생성 (2~5분)
