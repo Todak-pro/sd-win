@@ -1,0 +1,51 @@
+{
+  "name": "stock-diary",
+  "version": "1.0.0",
+  "description": "스톡 다이어리 — 나의 투자 일기장",
+  "private": true,
+  "main": "main.js",
+  "author": {
+    "name": "Todak-pro",
+    "email": "forcite1@naver.com"
+  },
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron":         "^29.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId":       "com.todakpro.stockdiary",
+    "productName": "스톡 다이어리",
+    "copyright":   "Copyright © 2026 Todak-pro",
+    "asar":        true,
+    "directories": {
+      "output":         "dist",
+      "buildResources": "assets"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "index.html"
+    ],
+    "win": {
+      "target": [
+        { "target": "nsis",     "arch": ["x64"] },
+        { "target": "portable", "arch": ["x64"] }
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick":                           false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut":              true,
+      "createStartMenuShortcut":            true,
+      "shortcutName":                       "스톡 다이어리",
+      "installerLanguages":                 ["ko-KR"],
+      "language":                           "1042"
+    },
+    "compression": "maximum"
+  }
+}
